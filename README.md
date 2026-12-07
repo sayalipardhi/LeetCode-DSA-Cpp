@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0283-move-zeroes) |
+| [0704-binary-search](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0704-binary-search) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1920-build-array-from-permutation) |
@@ -113,4 +114,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0011-container-with-most-water) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
