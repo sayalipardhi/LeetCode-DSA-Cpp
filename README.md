@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0283-move-zeroes) |
+| [0540-single-element-in-a-sorted-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0278-first-bad-version](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0278-first-bad-version) |
+| [0540-single-element-in-a-sorted-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Newton's Method
