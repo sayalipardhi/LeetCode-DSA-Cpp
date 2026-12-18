@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0229-majority-element-ii) |
+| [0567-permutation-in-string](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0567-permutation-in-string) |
 ## Sorting
 |  |
 | ------- |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0344-reverse-string) |
+| [0567-permutation-in-string](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0567-permutation-in-string) |
 ## Recursion
 |  |
 | ------- |
@@ -179,9 +181,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0344-reverse-string) |
+| [0567-permutation-in-string](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0567-permutation-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Stack
 |  |
 | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
+## Sliding Window
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
