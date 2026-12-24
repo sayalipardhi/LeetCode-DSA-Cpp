@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0238-product-of-array-except-self) |
+| [0240-search-a-2d-matrix-ii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0414-third-maximum-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0540-single-element-in-a-sorted-array) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0191-number-of-1-bits) |
+| [0240-search-a-2d-matrix-ii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0240-search-a-2d-matrix-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0240-search-a-2d-matrix-ii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0240-search-a-2d-matrix-ii) |
 | [0278-first-bad-version](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0704-binary-search) |
@@ -205,4 +208,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0240-search-a-2d-matrix-ii) |
 <!---LeetCode Topics End-->
