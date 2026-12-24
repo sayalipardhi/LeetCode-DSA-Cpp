@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1929-concatenation-of-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2235-add-two-integers](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/2235-add-two-integers) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0229-majority-element-ii) |
 | [0414-third-maximum-number](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0414-third-maximum-number) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0011-container-with-most-water) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
