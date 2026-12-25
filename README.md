@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0867-transpose-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0867-transpose-matrix) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1480-running-sum-of-1d-array) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0258-add-digits) |
+| [0867-transpose-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0867-transpose-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1920-build-array-from-permutation](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1929-concatenation-of-array) |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0240-search-a-2d-matrix-ii) |
+| [0867-transpose-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
