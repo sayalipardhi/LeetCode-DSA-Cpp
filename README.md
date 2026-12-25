@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0414-third-maximum-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0540-single-element-in-a-sorted-array) |
+| [0566-reshape-the-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0566-reshape-the-matrix) |
 | [0704-binary-search](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0867-transpose-matrix) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0258-add-digits) |
+| [0566-reshape-the-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0867-transpose-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1920-build-array-from-permutation](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1920-build-array-from-permutation) |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0240-search-a-2d-matrix-ii) |
+| [0566-reshape-the-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/1672-richest-customer-wealth) |
