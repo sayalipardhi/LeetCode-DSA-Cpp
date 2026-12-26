@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0242-valid-anagram) |
 | [0567-permutation-in-string](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0567-permutation-in-string) |
 ## Sorting
 |  |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0414-third-maximum-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0557-reverse-words-in-a-string-iii) |
