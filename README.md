@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0088-merge-sorted-array) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/sayalipardhi/LeetCode-DSA-Cpp/tree/master/0258-add-digits) |
